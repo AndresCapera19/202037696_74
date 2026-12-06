@@ -25,7 +25,7 @@ def consultar_registros() -> None:
     for intento in range(1, MAX_INTENTOS + 1):
         consulta = input(f"Consulta {intento}/{MAX_INTENTOS}: ").strip()
         direccion = NOMBRES_REGISTRO.get(
-            consulta.lower(), consulta.upper()
+            consulta.lower(), consulta.lower()
         )
         registro = MAPA_BME680.get(direccion)
 
@@ -41,6 +41,3 @@ def consultar_registros() -> None:
 
 if __name__ == "__main__":
     consultar_registros()
-```[cite: 13, 18]
-
-Con eso quedan cubiertos los módulos de la **Tarea 2** y la **Tarea 3** dentro del repositorio y la evidencia de commits lista para el informe[cite: 3, 18, 28].
